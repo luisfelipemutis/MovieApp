@@ -3,7 +3,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { PeliculasService } from '../../services/peliculas.service';
 import { MovieResponse } from '../../interfaces/movie-response';
 import { Location } from '@angular/common';
-import { Cast } from 'src/app/interfaces/credits-responde';
+import { Cast } from '../../interfaces/credits-responde';
 import { combineLatest } from 'rxjs';
 
 @Component({

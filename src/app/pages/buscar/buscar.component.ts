@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
-import { Movie } from 'src/app/interfaces/cartelera-response';
+import { Movie } from '../../interfaces/cartelera-response';
 import { PeliculasService } from '../../services/peliculas.service';
 
 @Component({

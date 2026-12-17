@@ -1,6 +1,6 @@
 import { Component, Input, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
-import { Movie } from 'src/app/interfaces/cartelera-response';
+import { Movie } from '../../interfaces/cartelera-response';
 
 @Component({
   selector: 'app-peliculas-poster-grid',

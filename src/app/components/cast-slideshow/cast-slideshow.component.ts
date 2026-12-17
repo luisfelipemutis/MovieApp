@@ -1,5 +1,5 @@
 import { Component, Input, OnInit, AfterViewInit } from '@angular/core';
-import { Cast } from 'src/app/interfaces/credits-responde';
+import { Cast } from '../../interfaces/credits-responde';
 import Swiper from 'swiper';
 
 @Component({
